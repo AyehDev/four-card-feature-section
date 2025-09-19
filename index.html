@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
   
   <title>Frontend Mentor | Four card feature section</title>
 
@@ -16,7 +17,7 @@
 </head>
 <body>
   
-  Reliable, efficient delivery
+  <!-- Reliable, efficient delivery
   Powered by Technology
 
   Our Artificial Intelligence powered tools use millions of project data points 
@@ -32,12 +33,50 @@
   Regularly evaluates our talent to ensure quality
 
   Calculator
-  Uses data from past projects to provide better delivery estimates
+  Uses data from past projects to provide better delivery estimates -->
 
+
+
+  <section class = "container">
+    <div class="header">
+      <h1>
+        <span class="head-intro__p1">Reliable, efficient delivery </span><br>
+        Powered by Technology
+      </h1>
+      <p>Our Artificial Intelligence powered tools use millions of project data points 
+      to ensure that your project is successful</p>
+    </div>
+    
+    <div class="grid-container">
+      <div class="cyan-card">
+        <h4>Supervisor</h4>
+        <p>Monitors activity to identify project roadblocks</p>
+        <img src="./images/icon-supervisor.svg" alt="Supervisor Icon" id="svg1">
+      </div>
+
+      <div class="red-card">
+        <h4>Team Builder</h4>
+        <p>Scans our talent network to create the optimal team for your project</p>
+        <img src="./images/icon-team-builder.svg" alt="Team-builder Icon" id="svg2">
+      </div>
+
+      <div class="orange-card">
+        <h4>Karma</h4>
+        <p>Regularly evaluates our talent to ensure quality</p>
+        <img src="./images/icon-karma.svg" alt="Karma Icon" id="svg3">
+      </div>
+
+      <div class="blue-card">
+        <h4>Calculator</h4>
+        <p>Uses data from past projects to provide better delivery estimates</p>
+        <img src="./images/icon-calculator.svg" alt="Calculator Icon" id="svg4">
+      </div>
+    </div>
+  </section>
   
   <footer>
     <p class="attribution">
-      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>. 
       Coded by <a href="#">Your Name Here</a>.
     </p>
   </footer>
