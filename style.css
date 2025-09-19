@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap');
+
+
+*, 
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    /* primary colors / card-component */
+    --primary-Red: hsl(0, 78%, 62%);
+    --primary-Cyan: hsl(180, 62%, 55%);
+    --primary-Orange: hsl(34, 97%, 64%);
+    --primary-Blue: hsl(212, 86%, 64%);
+
+    /* neutral colors / background - card shadow */
+    --Grey-500: hsl(234, 12%, 34%);
+    --Grey-400: hsl(212, 6%, 44%);
+    --White: hsl(0, 0%, 100%);
+
+
+
+    /* font */
+    --font-family:'poppins', sans-serif;
+    --fw-600:600;
+    --fw-400:400;
+    --fw-200:200;
+
+}
+
+body{
+    height: 100vh;
+    font-family: var(--font-family);
+    background-color: var(--White);
+    color: var(--Grey-400);
+    display: grid;
+    place-items: center;
+    /* justify-content: center;
+    align-items: center;
+    flex-direction: column; */
+    /* line-height: 1.6px; */
+}
+
+
+.container{
+    width:min(80%, 80rem);
+    padding: 0 2rem;
+    margin:5rem 0;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    margin-bottom: 5em;
+    width: 100%;
+}
+
+span{
+    font-weight: var(--fw-200);
+}
+
+p{
+    font-size: 0.87rem;
+}
+
+#svg{
+    
+    width: 44px;
+    height: 44px;
+}
+
+.cyan-card, .red-card, .orange-card, .blue-card > #svg {
+    d
+    align-items: self-end;
+    
+}
+
+.cyan-card{
+    background-color: var(--White);
+    margin-bottom: 6px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
